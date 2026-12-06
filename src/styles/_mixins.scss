@@ -1,0 +1,15 @@
+@use 'variables' as *;
+
+@mixin small-screen {
+  @media (max-width: $breakpoint-small) {
+    @content;
+  }
+}
+
+@mixin overline {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}

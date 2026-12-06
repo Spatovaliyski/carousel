@@ -1,0 +1,94 @@
+@use '../styles/mixins' as *;
+@use '../styles/variables' as *;
+
+.app {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100svh;
+  overflow-x: hidden;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px 48px;
+  padding: 44px $gutter 0;
+
+  @include small-screen {
+    padding: 24px $gutter-small 0;
+  }
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+}
+
+.eyebrow {
+  @include overline;
+  margin: 0;
+}
+
+.title {
+  margin: 0;
+  font-family: 'Inter Tight', Inter, sans-serif;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.sizes {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--surface);
+
+  button {
+    height: 36px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--ink-2);
+    font-size: 14px;
+
+    &[aria-pressed='true'] {
+      background: #fff;
+      color: var(--ink);
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgb(16 17 20 / 12%);
+    }
+  }
+}
+
+.main {
+  min-width: 0;
+  padding-top: 40px;
+
+  @include small-screen {
+    padding-top: 28px;
+  }
+}
+
+.state {
+  margin: 0 $gutter;
+  padding: 48px 0;
+  color: var(--muted);
+
+  @include small-screen {
+    margin: 0 $gutter-small;
+  }
+}

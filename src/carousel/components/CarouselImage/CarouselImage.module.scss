@@ -1,0 +1,29 @@
+// Theming: --ic-placeholder, --ic-radius.
+%frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--ic-radius, 6px);
+  background: var(--ic-placeholder, #e9ebee);
+}
+
+.image {
+  @extend %frame;
+  object-fit: cover;
+  -webkit-user-drag: none;
+}
+
+.placeholder {
+  @extend %frame;
+}
+
+.error {
+  @extend %frame;
+  display: grid;
+  place-items: center;
+  background: #f6f2f3;
+  color: #8a1c3f;
+  font:
+    500 12px/1.4 system-ui,
+    sans-serif;
+}

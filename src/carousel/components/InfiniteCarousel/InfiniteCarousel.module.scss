@@ -1,0 +1,36 @@
+// The consumer sets the scroller's height; tiles take it. Theming: --ic-focus.
+.scroller {
+  position: relative;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain; // stops the browser's back-swipe from the strip
+  scrollbar-width: none;
+  contain: layout paint;
+  cursor: grab;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &[data-dragging] {
+    cursor: grabbing;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--ic-focus, #2952e3);
+    outline-offset: 2px;
+  }
+}
+
+.band {
+  position: relative;
+  height: 100%;
+  user-select: none;
+}
+
+.tile {
+  position: absolute;
+  top: 0;
+  left: 0;
+  contain: layout; // not paint: captions may draw below the tile
+}

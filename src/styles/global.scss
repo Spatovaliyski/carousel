@@ -1,0 +1,28 @@
+:root {
+  --ink: #101114;
+  --ink-2: #43474e;
+  --muted: #5b5f66;
+  --line: #e5e7eb;
+  --surface: #f1f2f4;
+  --accent: #2952e3;
+  --ic-placeholder: #e9ebee;
+  --ic-radius: 6px;
+  --ic-focus: var(--accent);
+  color: var(--ink);
+  background: #fff;
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}

@@ -1,0 +1,41 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.stats {
+  padding: 24px $gutter 48px;
+
+  @include small-screen {
+    padding: 16px $gutter-small 32px;
+  }
+}
+
+.title {
+  @include overline;
+  margin: 0 0 16px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px 32px;
+  margin: 0;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.value {
+  margin: 2px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.note {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
